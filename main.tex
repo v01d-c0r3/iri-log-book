@@ -714,17 +714,18 @@ and the log accurately shows that an XMAS scan was triggered. All outputs in the
 %  LAB 7
 % =====================================================================
 \clearpage
-\section{Lab 7: IDS: Writing Snort Rules}
+\section{Lab 7: IDS: Writing Rules}
 
 \subsection{Overview and Theory}
 \ldots
 
-\subsection{Flag 1: Title}
+%---------------------------------------------------------------
+\subsection{Flag 1: Finding a Flag Over the Wire}
 
 \subsubsection{Evidence}
-\screenshot{lab7_flag1_commands.png}{Commands run and their output.}
-\screenshot{lab7_flag1_flag.png}{Flag provided by Hackerbot.}
-\flagvalue{FLAG{replace_me}}
+\screenshot[fig:lab7-a1-cmds]{lab7/commands1.png}{Commands run and their output.}
+\screenshot[fig:lab7-a1-flag]{lab7/flag1.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{933094aa}}
 
 \subsubsection{Technical Steps}
 \ldots
@@ -732,9 +733,115 @@ and the log accurately shows that an XMAS scan was triggered. All outputs in the
 \subsubsection{Challenge-Specific Theory}
 \ldots
 
+%---------------------------------------------------------------
+\subsection{Flag 2: Snort Rule: TCP Connection Attempt to a Port}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a2-cmds]{lab7/commands2.png}{Commands run and their output.}
+\screenshot[fig:lab7-a2-flag]{lab7/flag2.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{buhls typtos}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 3: Snort Rule: Detecting Specific Packet Contents}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a3-cmds]{lab7/commands3.png}{Commands run and their output.}
+\screenshot[fig:lab7-a3-flag]{lab7/flag3.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{WnFPd1HWYuB3q9WAjvNtfg}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 4: Snort Rule: Connection Attempt to a Named Service (1)}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a4-cmds]{lab7/commands4.png}{Commands run and their output.}
+\screenshot[fig:lab7-a4-flag]{lab7/flag4.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{c8677868886a5c78f7fa32200fafacbc}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 5: Snort Rule: Connection Attempt to a Named Service (2)}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a5-cmds]{lab7/commands5.png}{Commands run and their output.}
+\screenshot[fig:lab7-a5-flag]{lab7/flag5.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{1941f5cd}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 6: Snort Rule: Connection Attempt to a Named Service (3)}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a6-cmds]{lab7/commands6.png}{Commands run and their output.}
+\screenshot[fig:lab7-a6-flag]{lab7/flag6.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{phytochromes sideward}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 7: Snort Rule: Unencrypted POP3 Authentication Attempt}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a7-cmds]{lab7/commands7.png}{Commands run and their output.}
+\screenshot[fig:lab7-a7-flag]{lab7/flag7.png}{Flags provided by Hackerbot.}
+\flagvalue{flag{e2DlFK6Ja40vdz4H7zp9Xw}}
+\flagvalue{flag{microminisstephanetrolleybuseshypotaxesbuttholes}}
+\flagvalue{flag{159e0f9b}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 8: Snort Rule: Website Access Excluding /contact.html}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab7-a8-cmds]{lab7/commands8.png}{Commands run and their output.}
+\screenshot[fig:lab7-a8-flag]{lab7/flag8.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{d40e0cce}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
 \subsection{Log Book Questions}
-\labquestion{Question text.}
-Answer.
+
+\labquestion{Browse the existing rules in /etc/snort/rules and describe how one of the existing rules works.}
+\begin{lstlisting}
+  alert icmp $EXTERNAL_NET any -> $HOME_NET any (msg:"ICMP PING"; icode:0; itype:8; classtype:misc-activity; sid:384; rev:5;)
+\end{lstlisting}
+
+The rule above creates an alert for ICMP packets that are sent...
 
 % =====================================================================
 %  LAB 8
