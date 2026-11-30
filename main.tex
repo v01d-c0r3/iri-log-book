@@ -852,12 +852,13 @@ The rule above creates an alert for ICMP packets that are sent...
 \subsection{Overview and Theory}
 \ldots
 
-\subsection{Flag 1: Title}
+%---------------------------------------------------------------
+\subsection{Flag 1: Text-Based Matching of Exfiltrated Data}
 
 \subsubsection{Evidence}
-\screenshot{lab8_flag1_commands.png}{Commands run and their output.}
-\screenshot{lab8_flag1_flag.png}{Flag provided by Hackerbot.}
-\flagvalue{FLAG{replace_me}}
+\screenshot[fig:lab8-a1-cmds]{lab8/commands1.png}{Commands run and their output.}
+\screenshot[fig:lab8-a1-flag]{lab8/flag1.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{weatherlinesschoreographracialistbrithsdeprecate}}
 
 \subsubsection{Technical Steps}
 \ldots
@@ -865,9 +866,121 @@ The rule above creates an alert for ICMP packets that are sent...
 \subsubsection{Challenge-Specific Theory}
 \ldots
 
-\subsection{Log Book Questions}
-\labquestion{Question text.}
-Answer.
+%---------------------------------------------------------------
+\subsection{Flag 2: Regular Expression Matching and Finding the Data at Rest}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a2-cmds]{lab8/commands2.png}{Commands run and their output.}
+\screenshot[fig:lab8-a2-flag]{lab8/flag2.png}{Flags provided by Hackerbot.}
+\flagvalue{flag{WYqAvcwo18MyO0VvLGMwQ}}
+\screenshot[fig:lab8-a2-cmds2]{lab8/commands2.1.png}{Commands run and their output.}
+\screenshot[fig:lab8-a2-flag]{lab8/flag2.png}{Flags provided by Hackerbot.}
+\flagvalue{flag{15d08ab937c3383fd1b6f47f940de446}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 3: Hash-Based Matching}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a3-cmds]{lab8/commands3.png}{Commands run and their output.}
+\screenshot[fig:lab8-a3-flag]{lab8/flag3.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{e1f6b146db840542bb268d9664863a30}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 4: Investigating the Incident: Where the Data Went}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a4-cmds]{lab8/commands4.png}{Commands run and their output.}
+\screenshot[fig:lab8-a4-cmds]{lab8/commands4.1.png}{Commands run and their output.}
+\screenshot[fig:lab8-a4-flag]{lab8/flag4.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{autolytic saliently}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 5: Incident Question: What Was Taken}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a5-cmds]{lab8/commands5.png}{Commands run and their output.}
+\screenshot[fig:lab8-a5-flag]{lab8/flag5.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{2dcda5084f253ec32b53097879a436e4}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 6: Incident Question: How the Attacker Got In}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a6-cmds]{lab8/commands6.png}{Commands run and their output.}
+\screenshot[fig:lab8-a6-flag]{lab8/flag6.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{blade mazarinade}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 7: Incident Question: ATT\&CK Exfiltration Technique}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a7-cmds]{lab8/commands7.png}{ATT\&CK Technique used.}
+\screenshot[fig:lab8-a7-flag]{lab8/flag7.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{Bloomery impeachabilities}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 8: Incident Question: Breach Reporting Deadline}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a8-cmds]{lab8/commands8.png}{ICO Reporting policy.}
+\screenshot[fig:lab8-a8-flag]{lab8/flag8.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{ff4f3c71}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 9: Containment with a Packet Filter}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab8-a9-cmds]{lab8/commands9.png}{Commands run and their output.}
+\screenshot[fig:lab8-a9-flag]{lab8/flag9.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{paJRzWFXzUyR1A4mhNUPCg}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
 
 % =====================================================================
 %  LAB 9
@@ -878,11 +991,40 @@ Answer.
 \subsection{Overview and Theory}
 \ldots
 
-\subsection{Flag 1: Title}
+%---------------------------------------------------------------
+\subsection{Flag 1: The Backdoor's Hidden Port}
 
 \subsubsection{Evidence}
-\screenshot{lab9_flag1_commands.png}{Commands run and their output.}
-\screenshot{lab9_flag1_flag.png}{Flag provided by Hackerbot.}
+\screenshot[fig:lab9-a1-cmds]{lab9/commands1.png}{Commands run and their output.}
+\screenshot[fig:lab9-a1-flag]{lab9/flag1.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{66c2fae12e1393e5b46cf366d0c5b280}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 2: The Backdoor's Session Marker}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab9-a2-cmds]{lab9/commands2.png}{Commands run and their output.}
+\screenshot[fig:lab9-a2-flag]{lab9/flag2.png}{Flag provided by Hackerbot.}
+\flagvalue{flag{737ed2aa}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 3: The Hidden Processes}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab9-a3-cmds]{lab9/commands3.png}{Commands run and their output.}
+\screenshot[fig:lab9-a3-flag]{lab9/flag3.png}{Flag provided by Hackerbot.}
 \flagvalue{FLAG{replace_me}}
 
 \subsubsection{Technical Steps}
@@ -891,34 +1033,78 @@ Answer.
 \subsubsection{Challenge-Specific Theory}
 \ldots
 
+%---------------------------------------------------------------
+\subsection{Flag 4: The Deleted Binary's Real Name}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab9-a4-cmds]{lab9/commands4.png}{Commands run and their output.}
+\screenshot[fig:lab9-a4-flag]{lab9/flag4.png}{Flag provided by Hackerbot.}
+\flagvalue{FLAG{replace_me}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 5: The Backdoor Process's Name}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab9-a5-cmds]{lab9/commands5.png}{Commands run and their output.}
+\screenshot[fig:lab9-a5-flag]{lab9/flag5.png}{Flag provided by Hackerbot.}
+\flagvalue{FLAG{replace_me}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 6: The Secret in the Environment}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab9-a6-cmds]{lab9/commands6.png}{Commands run and their output.}
+\screenshot[fig:lab9-a6-flag]{lab9/flag6.png}{Flag provided by Hackerbot.}
+\flagvalue{FLAG{replace_me}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
+\subsection{Flag 7: The Shell Command That Was Never Saved}
+
+\subsubsection{Evidence}
+\screenshot[fig:lab9-a7-cmds]{lab9/commands7.png}{Commands run and their output.}
+\screenshot[fig:lab9-a7-flag]{lab9/flag7.png}{Flag provided by Hackerbot.}
+\flagvalue{FLAG{replace_me}}
+
+\subsubsection{Technical Steps}
+\ldots
+
+\subsubsection{Challenge-Specific Theory}
+\ldots
+
+%---------------------------------------------------------------
 \subsection{Log Book Questions}
-\labquestion{Question text.}
+
+\labquestion{What are the risks and the benefits of keeping this log on the compromised machine itself, rather than on a separate machine or on paper? When might a handwritten note of what you did be worth more than a file on the system you are investigating?}
 Answer.
 
-% =====================================================================
-%  LAB 10
-% =====================================================================
-\clearpage
-\section{Lab 10: Offline Analysis}
+\labquestion{Why can you not rely on ps and netstat, run on the compromised machine itself, to tell you what is really running on it?}
+Answer.
 
-\subsection{Overview and Theory}
-\ldots
+\labquestion{Compare the BusyBox output with the ps and netstat you ran before. What appears here that the machine's own tools left out?}
+Answer.
 
-\subsection{Flag 1: Title}
+\labquestion{Your live\_capture.raw was taken while the server kept running. Why does that make it an unreliable source of evidence, and which kind of analysis suffers the most from it?}
+Answer.
 
-\subsubsection{Evidence}
-\screenshot{lab10_flag1_commands.png}{Commands run and their output.}
-\screenshot{lab10_flag1_flag.png}{Flag provided by Hackerbot.}
-\flagvalue{FLAG{replace_me}}
-
-\subsubsection{Technical Steps}
-\ldots
-
-\subsubsection{Challenge-Specific Theory}
-\ldots
-
-\subsection{Log Book Questions}
-\labquestion{Question text.}
+\labquestion{You recovered the same kind of evidence in two ways in this lab: with a Volatility plugin that understands kernel structures, and with a plain strings search. When would you reach for each, and what can the structured plugin tell you that strings cannot?}
 Answer.
 
 % =====================================================================
